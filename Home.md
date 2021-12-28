@@ -8,3 +8,7 @@
 
 ### 2021-12-27
 * Completed python script which greps knowns variants in the obtained VCF-file. Python script is called vc_check.py. Outputs are txt-files with detected variants that were in the VCF, variants that were not and a summary stats.  
+
+### 2021-12-28
+* Added updated python-scipts that plots context-dependent substitutions. It is called subst_context_updated.py.
+* Added accurate graphs in the graph folder that show context-dependent substitutions. 
