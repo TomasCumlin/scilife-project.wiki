@@ -12,3 +12,6 @@
 ### 2021-12-28
 * Added updated python-scipts that plots context-dependent substitutions. It is called subst_context_updated.py.
 * Added accurate graphs in the graph folder that show context-dependent substitutions. 
+
+### 2021-12-30
+* Script called subst_neghbours.py created. Will plot all possible subst and their neghbours. Only creates plots and for the counts. I.e. no freq. 
