@@ -15,3 +15,6 @@
 
 ### 2021-12-30
 * Script called subst_neghbours.py created. Will plot all possible subst and their neghbours. Only creates plots and for the counts. I.e. no freq. 
+
+### 2022-01-01
+* Subst_neghbours.py modified and re-named to subst_neghbours_freq.py which also gives the frequencies and not just the counts of substitution scenarios. Currently, it prints graphs, but function within script gives two lits of dicts with counts and frequencies.
