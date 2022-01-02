@@ -22,3 +22,7 @@
 * Subst_neghbours.py modified and re-named to subst_neghbours_freq.py which also gives the frequencies and not just the counts of substitution scenarios. Currently, it prints graphs, but function within script gives two lits of dicts with counts and frequencies.
 
 ![](https://github.com/TomasCumlin/scilife-project/blob/main/test_data/graphs/subst_neighbour_freq_2.png)
+
+### 2022-01-02
+* subst_neighbour_freq_ratio.py added. It's the same as subst_neghbours_freq.py but also prints out the transition/transversion ratio. 
+* Results of the test data was: 0.8563688841451486 (counts) and 0.8650582055098099 (frequency)
