@@ -113,25 +113,23 @@ _Gets all mapq of each read from the BAM-file and immediately plot it. _
 
 ### Based on substitutions: 
 
-Code name: sam_test.py
+**Code name:** sam_test.py
 
     Input: sample.bam
 
     Output: text_file.txt
 
 
-Code name: filtersamreads.sh
+**Code name:** filtersamreads.sh
 
     Input: marked_duplicates.bam
 
     Output: marked_duplicates_filtered.bam
 
 
+### Based on mapq-values 
 
-
-#   Filter bam-file based on mapq-values 
-
-Code: filter_sam_mapq.py (then use filtersamreads.sh) -> to be merged
+**Code:** filter_sam_mapq.py (then use filtersamreads.sh) -> to be merged
 
     Input: sample.bam
 
@@ -145,37 +143,38 @@ Code: filter_sam_mapq.py (then use filtersamreads.sh) -> to be merged
 
 Code name: vc_gatk4.sh
 
-    Input: bam-file (filtered or unfiltered) 
+    **Input:** bam-file (filtered or unfiltered) 
 
-    Output: vcf-file
+   ** Output:** vcf-file
 
 
 Code name: vc_check.py
 
-    Input: vcf-file (filtered or unfiltered) and HD832_variants.txt
+    **Input: **vcf-file (filtered or unfiltered) and HD832_variants.txt
 
-    Output: 3 txt-files with a list of detected variants, undetected variants and summary ratio. 
+    **Output:** 3 txt-files with a list of detected variants, undetected variants and summary ratio. 
 
 
 *** 
 
 ## 8.   Error profile 
 
-Software: Mpileup 
-Instead of obtaining a heavy pileup-file, it plots immediately. 
+**Software:** Mpileup 
+
+_Instead of obtaining a heavy pileup-file, it plots immediately. _
 
 Code name: mpileup_substitution_count_updated.py AND subst_context_updated.py
 
-note: First code does the pileup process but the updated plotting is in the other code. I.e. these two need to be merged. 
+_note: First code does the pileup process but the updated plotting is in the other code. I.e. these two need to be merged. _
 
-    Input: marked_duplicates.bam
+    _Input:_ marked_duplicates.bam
 
-    Output: graphs (.png)
+   _ Output:_ graphs (.png)
 
  
-Code name: subst_neighbour_freq_ratio.py
+**Code name:** subst_neighbour_freq_ratio.py
 
-note: gives plots of substituents and their neighbors (context) and a txt-file with transition/transversion ratio 
+_note: gives plots of substituents and their neighbors (context) and a txt-file with transition/transversion ratio _
 
     Input: pileup-file… 
 
