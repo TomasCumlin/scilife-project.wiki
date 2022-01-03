@@ -75,25 +75,44 @@
 
 ***
 
-## 3.   Plot number of substitutions 
+## 3.1   Plot number of substitutions 
 *Goal is to get a histogram and decide a threshold to filter the BAM-file
 
-Code name: subst_counts.py
+_a) Gets all counts from all reads (with MD-tag) from the BAM-file and add it in a txt-file. _
+**Code name:** subst_counts.py
 
     Input: sample.bam
 
     Output: counter_file.txt 
 
-
-Code name: histogram_counts_cumulative.py
+_b) Plotting the counts._
+**Code name:** histogram_counts_cumulative.py
 
     Input: counter_file.txt 
 
     Output: plot (to be modified so it saves as .png) 
 
+## 3.1   Plot number of mapqvalues
+
+(plot distribution of values (look at subst_counts.py and histogram_counts_cumulative.py) -> decide a threshold)
+get txt-file with read-names to remove (look at sam_test.py)
+filter the reads (looks at filtersamreads.sh) 
+Multiqc check 
+
+
+#   Plot number of mapq 
+Goal is to get a histogram and decide a threshold to filter the BAM-file
+
+Code name: mapq_count.py, mapq_count_reverse.py
+
+    Input: sample.bam
+
+    Output: histograms 
+
+
 ***
 
-## 6.   Filter the bam file
+## 4.   Filter the bam file
 
 ### Based on substitutions: 
 
@@ -111,22 +130,7 @@ Code name: filtersamreads.sh
     Output: marked_duplicates_filtered.bam
 
 
-### Based on mapq-values
 
-(plot distribution of values (look at subst_counts.py and histogram_counts_cumulative.py) -> decide a threshold)
-get txt-file with read-names to remove (look at sam_test.py)
-filter the reads (looks at filtersamreads.sh) 
-Multiqc check 
-
-
-#   Plot number of mapq 
-Goal is to get a histogram and decide a threshold to filter the BAM-file
-
-Code name: mapq_count.py, mapq_count_reverse.py
-
-    Input: sample.bam
-
-    Output: histograms 
 
 #   Filter bam-file based on mapq-values 
 
