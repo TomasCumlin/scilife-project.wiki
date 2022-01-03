@@ -4,18 +4,18 @@
 
 **Code:**    file.fastqc.gz
 
-    **Input:**    VAL-01_R1.fastq.gz, VAL-01_R2.fastq.gz
+    Input:   VAL-01_R1.fastq.gz, VAL-01_R2.fastq.gz
 
-    **Output:**    fastqc.html 
+    Output:    fastqc.html 
 
 
 **Software:**    Fastp 
 
 **Code_name:**    fastp_QC_code.txt
 
-    **Input:**    VAL-01_R1.fastq.gz, VAL-01_R2.fastq.gz
+    Input:    VAL-01_R1.fastq.gz, VAL-01_R2.fastq.gz
 
-    **Output:**    fastp.html (and output.fq.gz)
+    Output:    fastp.html (and output.fq.gz)
 
 ***
 
@@ -25,9 +25,9 @@
 
 **Code name:**    bwa_code.sh   
 
-    **Input:**    VAL-01_R1.fastq.gz and  hg19.with.mt.fasta (reference)  
+    Input:    VAL-01_R1.fastq.gz and  hg19.with.mt.fasta (reference)  
 
-    **Output:**    sample.bam 
+    Output:    sample.bam 
 
 
 ### 2.1   Mark duplicates
@@ -37,9 +37,9 @@
 
 **Code name:** markduplicates_code.sh 
 
-    **Input:** sample.bam  
+    Input: sample.bam  
 
-    **Output:** marked_duplicates.bam, marked_dup_metrics.txt
+    Output: marked_duplicates.bam, marked_dup_metrics.txt
 
 
 ### 2.2   Quality control of alignment
@@ -50,9 +50,9 @@
 
 **Code name:** hsmetrics_duplicatemetrics_code.sh
 
-    **Input:** sample.bam (and some additional files. See code)
+    Input: sample.bam (and some additional files. See code)
 
-    **Output:** hs_metrics.txt
+    Output: hs_metrics.txt
 
 
 **Software: **Picard “Collectdublicatemetrics” 
@@ -68,9 +68,9 @@
 
 **Code name:** ? (multiqc_duplicatemetrics.R?, probably not)  
 
-     **Input:** txt-files
+    Input: txt-files
 
-    **Output:** multiqc_report.html
+    Output: multiqc_report.html
 
 
 ***
@@ -80,16 +80,16 @@
 
 Code name: subst_counts.py
 
-Input: sample.bam
+    Input: sample.bam
 
-Output: counter_file.txt 
+    Output: counter_file.txt 
 
 
 Code name: histogram_counts_cumulative.py
 
-Input: counter_file.txt 
+    Input: counter_file.txt 
 
-Output: plot (to be modified so it saves as .png) 
+    Output: plot (to be modified so it saves as .png) 
 
 ***
 
@@ -99,16 +99,16 @@ Output: plot (to be modified so it saves as .png)
 
 Code name: sam_test.py
 
-Input: sample.bam
+    Input: sample.bam
 
-Output: text_file.txt
+    Output: text_file.txt
 
 
 Code name: filtersamreads.sh
 
-Input: marked_duplicates.bam
+    Input: marked_duplicates.bam
 
-Output: marked_duplicates_filtered.bam
+    Output: marked_duplicates_filtered.bam
 
 
 ### Based on mapq-values
@@ -124,16 +124,17 @@ Goal is to get a histogram and decide a threshold to filter the BAM-file
 
 Code name: mapq_count.py, mapq_count_reverse.py
 
-Input: sample.bam
+    Input: sample.bam
 
-Output: histograms 
+    Output: histograms 
 
 #   Filter bam-file based on mapq-values 
 
 Code: filter_sam_mapq.py (then use filtersamreads.sh) -> to be merged
 
-input: sample.bam
-Output: txt-file with qnames which should be removed. 
+    Input: sample.bam
+
+    Output: txt-file with qnames which should be removed. 
 
 
 ***
@@ -143,16 +144,16 @@ Output: txt-file with qnames which should be removed.
 
 Code name: vc_gatk4.sh
 
-Input: bam-file (filtered or unfiltered) 
+    Input: bam-file (filtered or unfiltered) 
 
-Output: vcf-file
+    Output: vcf-file
 
 
 Code name: vc_check.py
 
-Input: vcf-file (filtered or unfiltered) and HD832_variants.txt
+    Input: vcf-file (filtered or unfiltered) and HD832_variants.txt
 
-Output: 3 txt-files with a list of detected variants, undetected variants and summary ratio. 
+    Output: 3 txt-files with a list of detected variants, undetected variants and summary ratio. 
 
 
 *** 
@@ -166,15 +167,15 @@ Code name: mpileup_substitution_count_updated.py AND subst_context_updated.py
 
 note: First code does the pileup process but the updated plotting is in the other code. I.e. these two need to be merged. 
 
-Input: marked_duplicates.bam
+    Input: marked_duplicates.bam
 
-Output: graphs (.png)
+    Output: graphs (.png)
 
  
 Code name: subst_neighbour_freq_ratio.py
 
 note: gives plots of substituents and their neighbors (context) and a txt-file with transition/transversion ratio 
 
-Input: pileup-file… 
+    Input: pileup-file… 
 
-Output: .png and txt-file. 
+    Output: .png and txt-file. 
