@@ -1,87 +1,82 @@
-# Codes and output summary 
-
 ## 1. Quality Check (and trimming) 
 
-Software: Fastqc 
+**Software:**    Fastqc 
 
-Code: fastqc file.fastqc.gz
+**Code:**    file.fastqc.gz
 
-Input: VAL-01_R1.fastq.gz, VAL-01_R2.fastq.gz
+    **Input:**    VAL-01_R1.fastq.gz, VAL-01_R2.fastq.gz
 
-Output: fastqc.html 
-
-
-Software: Fastp 
-
-Code_name: fastp_QC_code.txt
-
-Input: VAL-01_R1.fastq.gz, VAL-01_R2.fastq.gz
-
-Output: fastp.html (and output.fq.gz)
-
-***
-
-## 2.   Alignment
-
-Software: BWA
-
-Code name: bwa_code.sh   
-
-Input: VAL-01_R1.fastq.gz and  hg19.with.mt.fasta (reference)  
-
-Output: sample.bam 
+    **Output:**    fastqc.html 
 
 
-## 3.   Mark duplicates
-A step needed for variant calling
+**Software:**    Fastp 
 
-Software: Picard
+**Code_name:**    fastp_QC_code.txt
 
-Code name: markduplicates_code.sh 
+    **Input:**    VAL-01_R1.fastq.gz, VAL-01_R2.fastq.gz
 
-Input: sample.bam  
-
-Output: marked_duplicates.bam, marked_dup_metrics.txt
-
-
-## 4.   Quality control of alignment
-Collecting metric before and after filtering of BAM-file 
-MultiQC used to interpret the outputs of Picard
-
-Software: Picard “CollectHsMetrics” 
-
-Code name: hsmetrics_duplicatemetrics_code.sh
-
-Input: sample.bam (and some additional files. See code)
-
-Output: hs_metrics.txt
-
-
-Software: Picard “Collectdublicatemetrics” 
-
-Code name: QC_picard_command.txt
-
-Input: marked_duplicates.bam
-
-Output: output.metrics.txt
-
-
-
-Software: MultiQC
-
-Code name: ? (multiqc_duplicatemetrics.R?, probably not)  
-
-Input: txt-files
-
-Output: multiqc_report.html
-
+    **Output:**    fastp.html (and output.fq.gz)
 
 ***
 
-## 5.   Plot number of substitutions 
-Goal is to get a histogram and decide a threshold to filter the BAM-file
+## 2.  Alignment
+
+**Software:**    BWA
+
+**Code name:**    bwa_code.sh   
+
+    **Input:**    VAL-01_R1.fastq.gz and  hg19.with.mt.fasta (reference)  
+
+    **Output:**    sample.bam 
 
 
+### 2.1   Mark duplicates
+*A step needed for variant calling
+
+**Software:** Picard
+
+**Code name:** markduplicates_code.sh 
+
+    **Input:** sample.bam  
+
+    **Output:** marked_duplicates.bam, marked_dup_metrics.txt
+
+
+### 2.2   Quality control of alignment
+*Collecting metric before and after filtering of BAM-file 
+*MultiQC used to interpret the outputs of Picard
+
+**Software: **Picard “CollectHsMetrics” 
+
+**Code name:** hsmetrics_duplicatemetrics_code.sh
+
+    **Input:** sample.bam (and some additional files. See code)
+
+    **Output:** hs_metrics.txt
+
+
+**Software: **Picard “Collectdublicatemetrics” 
+
+**Code name:** QC_picard_command.txt
+
+    Input: marked_duplicates.bam
+
+    Output: output.metrics.txt
+
+
+**Software:** MultiQC
+
+**Code name:** ? (multiqc_duplicatemetrics.R?, probably not)  
+
+     **Input:** txt-files
+
+    **Output:** multiqc_report.html
+
+
+***
+
+## 3.   Plot number of substitutions 
+*Goal is to get a histogram and decide a threshold to filter the BAM-file
 
 Code name: subst_counts.py
 
