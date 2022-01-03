@@ -26,3 +26,7 @@
 ### 2022-01-02
 * subst_neighbour_freq_ratio.py added. It's the same as subst_neghbours_freq.py but also prints out the transition/transversion ratio. 
 * Results of the test data was: 0.8563688841451486 (counts) and 0.8650582055098099 (frequency)
+
+### 2022-01-02
+* Created scripts that can visualise and filter BAM-files based on mapq-values. mapq_count.py, mapq_count_reverse.py creates histograms of mapq. filter_sam_mapq.py gives a txt-file with qnames that has a mapq above a certain threshold. Then a modified version of filtersamreads.sh can be used to remove the from the bam-file.
+* filter_sam_mapq.py  should be merged with filtersamreads.sh so it's done in one step. 
