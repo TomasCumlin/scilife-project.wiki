@@ -156,19 +156,10 @@ Code name: vc_check.py
 
 _Instead of obtaining a heavy pileup-file, it plots immediately. _
 
-Code name: mpileup_substitution_count_updated.py AND subst_context_updated.py
+**Code name:** pileup_plots.py 
+**Previous Code: **mpileup_substitution_count_updated.py (mpileup and subst graphs), subst_context_updated.py (need pileup file as input and gives subst plots) and subst_neighbour_freq_ratio.py (gives neighbour graphs and transition/transversion ratio). 
 
-_note: First code does the pileup process but the updated plotting is in the other code. I.e. these two need to be merged. _
+    Input: marked_duplicates.bam
 
-    _Input:_ marked_duplicates.bam
+    Output: graphs(.png) and print a string with transition/transversion ratio. 
 
-   _ Output:_ graphs (.png)
-
- 
-**Code name:** subst_neighbour_freq_ratio.py
-
-_note: gives plots of substituents and their neighbors (context) and a txt-file with transition/transversion ratio _
-
-    Input: pileup-file… 
-
-    Output: .png and txt-file. 
