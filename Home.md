@@ -32,5 +32,5 @@
 * filter_sam_mapq.py  should be merged with filtersamreads.sh so it's done in one step.
 
 ### 2022-01-04
-# merged the codes  mpileup_substitution_count_updated.py, subst_context_updated.py and subst_neighbour_freq_ratio.py into one code called pileup_plots.py. 
+* merged the codes  mpileup_substitution_count_updated.py, subst_context_updated.py and subst_neighbour_freq_ratio.py into one code called pileup_plots.py. 
 * The code will create a python list with pileup-values (no pileup-file is created) and directly creates plots (substitiions and subst with neghbours) and the transition/transversion frequency. 
