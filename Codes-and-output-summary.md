@@ -79,21 +79,12 @@
  
 *Goal is to get a histogram and decide a threshold to filter the BAM-file
 
-_a) Gets all counts from all reads (with MD-tag) from the BAM-file and add it in a txt-file. _
 
-**Code name:** subst_counts.py
+**Code name:** subst_count_2.py (previousely subst_counts.py and then histogram_counts_cumulative.py)
 
     Input: sample.bam
 
-    Output: counter_file.txt 
-
-_b) Plotting the counts._
-
-**Code name:** histogram_counts_cumulative.py
-
-    Input: counter_file.txt 
-
-    Output: plot (to be modified so it saves as .png) 
+    Output: plot (.png) 
 
 ## 3.2   Plot number of mapqvalues
 
