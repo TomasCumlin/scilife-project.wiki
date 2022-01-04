@@ -120,7 +120,7 @@ _Gets all mapq of each read from the BAM-file and immediately plot it. _
     Output: text_file.txt
 
 
-**Code name:** filtersamreads.sh
+**Code name:**  filtersamreads.sh
 
     Input: marked_duplicates.bam
 
@@ -129,11 +129,13 @@ _Gets all mapq of each read from the BAM-file and immediately plot it. _
 
 ### Based on mapq-values 
 
-**Code:** filter_sam_mapq.py (then use filtersamreads.sh) -> to be merged
+**Code:** filter_sam_mapq_2.sh (must include filter_sam_mapq.py)
+
+* Remember to update variable within sh-script
 
     Input: sample.bam
 
-    Output: txt-file with qnames which should be removed. 
+    Output: filtered bam-file.
 
 
 ***
