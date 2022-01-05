@@ -161,5 +161,5 @@ _Instead of obtaining a heavy pileup-file, it plots immediately. _
 
     Input: marked_duplicates.bam
 
-    Output: graphs(.png) and print a string with transition/transversion ratio. 
+    Output: graphs(.png), txt-file with sorted subst (descending order) and print a string with transition/transversion ratio. 
 
