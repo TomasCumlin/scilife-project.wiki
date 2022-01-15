@@ -37,3 +37,6 @@
 
 ### 2022-01-13
 * vc_check.py corrected so summary text-file prints the correct output. 
+
+### 2022-01-15
+* pileup_plots.py updated so it now prints txt-files with subst counts and subst freq and transi/transv ratios.
