@@ -15,4 +15,23 @@
 
 ### Error Profile
 
+    Files:
+    counts_frequencies_prototype.txt
+    counts_frequencies_prototype.txt
+    trans_ratio_prototype.txt
+
+
+    subst_freq.png
+
+![](https://github.com/TomasCumlin/scilife-project/blob/main/run_1/subst_freq.png)
+
+
+    top_subst.png
+
+![](https://github.com/TomasCumlin/scilife-project/blob/main/run_1/top_subst.png)
+
+    subst_neighbour_freq_*.png
+
+![](https://github.com/TomasCumlin/scilife-project/blob/main/run_1/subst_neighbour_freq_0.png)
+
 ___    
