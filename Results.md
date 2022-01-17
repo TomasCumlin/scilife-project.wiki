@@ -1,8 +1,7 @@
 ## Run 1
 
-**BAM-file:** "mark_duplicates.bam"
-**BAMUtil:** None
-**Subst filtering:** None
-**Mapq filtering:** None
-
+    BAM-file: "mark_duplicates.bam"
+    BAMUtil: None
+    Subst filtering: None
+    Mapq filtering: None
 ___    
