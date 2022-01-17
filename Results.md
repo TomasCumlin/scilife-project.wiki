@@ -19,6 +19,7 @@ _It had no been trimmed pr pre-processed. Just created into a BAM-file with mark
     marked_dup_metrics.txt
     multiqc_report_2.html
 
+***
 
 ## Run 1
 
@@ -56,4 +57,32 @@ _It had no been trimmed pr pre-processed. Just created into a BAM-file with mark
 
 ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_1/subst_neighbour_freq_0.png)
 
-___    
+***
+
+
+## Run 1, left 5
+
+    folder: run_1_left_5
+    BAM-file: "left_5.bam"
+    BAMUtil: 5 bp from the left
+    Subst filtering: None
+    Mapq filtering: None
+
+### Variant Calling
+
+    Detected variants (%): 100.0 (#206)
+
+
+### Error Profile
+
+
+    subst_freq_left_5.png
+
+![](https://github.com/TomasCumlin/scilife-project/blob/main/run_1_left_5/subst_freq_left_5.png)
+
+
+    top_subst_left_5.png
+
+![](https://github.com/TomasCumlin/scilife-project/blob/main/run_1_left_5/top_subst_%7Bbatch_name%7D.png)
+
+***
