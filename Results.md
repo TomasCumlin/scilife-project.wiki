@@ -1,3 +1,22 @@
+## Data 1
+Data: Twist_DNA_ST
+_It had no been trimmed pr pre-processed. Just created into a BAM-file with marked duplicated._
+
+### QC-check
+    
+    Files:
+    VAL-01_R1_fastqc.html
+    VAL-01_R2_fastqc.html
+    fastp.html
+
+### BAM-file QC-check
+    
+    Files:
+    hs_metrics.txt
+    marked_dup_metrics.txt
+    multiqc_report_2.html
+
+
 ## Run 1
 
     BAM-file: "mark_duplicates.bam"
