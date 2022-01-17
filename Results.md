@@ -1,5 +1,6 @@
 ## Data 1
 Data: Twist_DNA_ST
+
 _It had no been trimmed pr pre-processed. Just created into a BAM-file with marked duplicated._
 
 ### QC-check
@@ -8,6 +9,8 @@ _It had no been trimmed pr pre-processed. Just created into a BAM-file with mark
     VAL-01_R1_fastqc.html
     VAL-01_R2_fastqc.html
     fastp.html
+
+![](https://github.com/TomasCumlin/scilife-project/blob/main/data_1/fastp_Qscores.png)
 
 ### BAM-file QC-check
     
