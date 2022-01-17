@@ -99,8 +99,17 @@ _Gets all mapq of each read from the BAM-file and immediately plot it. _
     Output: plots (.png) 
 
 ***
+## 5.   trimming the bam file
 
-## 4.   Filter the bam file
+**Code name:** trimbam.sh
+
+    Input: sample.bam
+
+    Output: trimmed bam-file
+
+
+
+## 5.   Filter the bam file
 
 ### Based on substitutions: 
 
@@ -131,7 +140,7 @@ _Gets all mapq of each read from the BAM-file and immediately plot it. _
 
 ***
 
-## 7.  Variant calling
+## 6.  Variant calling
 
 
 Code name: vc_gatk4.sh
@@ -150,7 +159,7 @@ Code name: vc_check.py
 
 *** 
 
-## 8.   Error profile 
+## 7.   Error profile 
 
 **Software:** Mpileup 
 
