@@ -86,3 +86,30 @@ _It had no been trimmed pr pre-processed. Just created into a BAM-file with mark
 ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_1_left_5/top_subst_%7Bbatch_name%7D.png)
 
 ***
+
+## Run 1, right 5
+
+    folder: run_1_right_5
+    BAM-file: "right_5.bam"
+    BAMUtil: 5 bp from the right
+    Subst filtering: None
+    Mapq filtering: None
+
+### Variant Calling
+
+    Detected variants (%): 100.0 (#206)
+
+
+### Error Profile
+
+
+    subst_freq_right_5.png
+
+![](https://github.com/TomasCumlin/scilife-project/blob/main/run_1_right_5/subst_freq_right_5.png)
+
+
+    top_subst_right_5.png
+
+![](https://github.com/TomasCumlin/scilife-project/blob/main/run_1_right_5/top_subst_right_5.png)
+
+***
