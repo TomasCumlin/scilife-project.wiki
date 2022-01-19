@@ -153,7 +153,7 @@ The substitution rates have been plotted at each read position. The rates are lo
 ![](https://github.com/TomasCumlin/scilife-project/blob/main/test_data/graphs/reads.jpeg) 
 
 
-Obtained error rates:
+**Obtained error rates from fgbio:**
 
 a_to_c_error_rate: 
          1.683183
@@ -190,5 +190,7 @@ t_to_c_error_rate:
 
 t_to_g_error_rate:
          0.317239 
+
+**Substitution rate from mpileup and python**
 
 ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_1/subst_freq.png)
