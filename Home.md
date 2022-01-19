@@ -40,3 +40,7 @@
 
 ### 2022-01-15
 * pileup_plots.py updated so it now prints txt-files with subst counts and subst freq and transi/transv ratios.
+
+### 2022-01-19
+* Obtained error rates using fgbio ErrorRateByReadPosition (script: fgbio.sh).
+* Plotted error rates with R-script subst_plots.R
