@@ -159,7 +159,7 @@ Code name: vc_check.py
 
 *** 
 
-## 7.   Error profile 
+## 7a.   Error profile 
 
 **Software:** Mpileup 
 
@@ -171,4 +171,18 @@ _Instead of obtaining a heavy pileup-file, it plots immediately. _
     Input: marked_duplicates.bam
 
     Output: graphs(.png), txt-file with sorted subst (descending order) and print a string with transition/transversion ratio. 
+
+***
+
+## 7b   Error profile using fgbio 
+
+**Software:** fgbio - ErrorRateByReadPosition
+
+**Code name:** fgbio.sh 
+
+    Input: marked_duplicates.bam
+
+    Output: marked_duplicates.error_rate_by_read_position.txt
+    Plotted with subst_plots.R
+
 
