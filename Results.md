@@ -144,10 +144,12 @@ _It had no been trimmed pr pre-processed. Just created into a BAM-file with mark
 
 ## Error Profile using fgbio ErrorRateByReadPosition
 
-The substitution rates have been plotted at each read position. The colous are chosen randomily just to seperate them better visually. 
+The substitution rates have been plotted at each read position. The rates are logged.
 
-![](https://github.com/TomasCumlin/scilife-project/blob/main/test_data/graphs/read_1.jpg)
+![](https://github.com/TomasCumlin/scilife-project/blob/main/test_data/graphs/read_1.jpeg)
 
-![](https://github.com/TomasCumlin/scilife-project/blob/main/test_data/graphs/read_2.jpg)
+![](https://github.com/TomasCumlin/scilife-project/blob/main/test_data/graphs/read_2.jpeg)
 
-![](https://github.com/TomasCumlin/scilife-project/blob/main/test_data/graphs/reads.jpg)
+![](https://github.com/TomasCumlin/scilife-project/blob/main/test_data/graphs/reads.jpeg) 
+
+
