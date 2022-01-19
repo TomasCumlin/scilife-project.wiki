@@ -155,29 +155,40 @@ The substitution rates have been plotted at each read position. The rates are lo
 
 Obtained error rates:
 
-a_to_c_error_rate 
-         1.683183 
-a_to_g_error_rate 
+a_to_c_error_rate: 
+         1.683183
+ 
+a_to_g_error_rate: 
          0.785186 
-a_to_t_error_rate 
+
+a_to_t_error_rate:
          0.534602 
-c_to_a_error_rate 
+
+c_to_a_error_rate:
          0.278096 
-c_to_g_error_rate 
+
+c_to_g_error_rate:
          0.220449 
-c_to_t_error_rate 
+
+c_to_t_error_rate:
          0.369438 
-g_to_a_error_rate 
+
+g_to_a_error_rate: 
          0.365036 
-g_to_c_error_rate 
+
+g_to_c_error_rate:
          0.260655 
-g_to_t_error_rate 
+
+g_to_t_error_rate:
           0.18402 
-t_to_a_error_rate 
+
+t_to_a_error_rate:
          0.228358 
-t_to_c_error_rate 
+
+t_to_c_error_rate:
          0.482691 
-t_to_g_error_rate 
+
+t_to_g_error_rate:
          0.317239 
 
 ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_1/subst_freq.png)
