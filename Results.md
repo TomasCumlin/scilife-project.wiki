@@ -214,38 +214,17 @@ The substitution rates have been plotted at each read position. The rates are lo
 
 **Obtained error rates from fgbio:**
 
-a_to_c_error_rate: 
-         0.323655 
-
-a_to_g_error_rate:
-         0.522538 
-
-a_to_t_error_rate:
-          0.12932 
-
-c_to_a_error_rate: 
-          0.26831 
-
-c_to_g_error_rate: 
-         0.190588 
-
-c_to_t_error_rate: 
-         0.357808 
-
-g_to_a_error_rate: 
-         0.356374 
-
-g_to_c_error_rate: 
-          0.23005 
-
-g_to_t_error_rate: 
-         0.152918 
-
-t_to_a_error_rate: 
-         0.219392 
-
-t_to_c_error_rate: 
-         0.470028 
-
-t_to_g_error_rate: 
-0.272612
+| Substutution type  | Untrimmed | Trimmed (5 from right) | Difference (%) |
+|--------------------|-----------|------------------------|----------------|
+| a_to_c_error_rate: | 1.683183  | 0.323655               | 80.771         |
+| a_to_g_error_rate: | 0.785186  | 0.522538               | 33.450         |
+| a_to_t_error_rate: | 0.534602  | 0.12932                | 75.810         |
+| c_to_a_error_rate: | 0.278096  | 0.26831                | 3.519          |
+| c_to_g_error_rate: | 0.220449  | 0.190588               | 13.546         |
+| c_to_t_error_rate: | 0.369438  | 0.357808               | 3.148          |
+| g_to_a_error_rate: | 0.365036  | 0.356374               | 2.373          |
+| g_to_c_error_rate: | 0.260655  | 0.23005                | 11.742         |
+| g_to_t_error_rate: | 0.18402   | 0.152918               | 16.901         |
+| t_to_a_error_rate: | 0.228358  | 0.219392               | 3.926          |
+| t_to_c_error_rate: | 0.482691  | 0.470028               | 2.623          |
+| t_to_g_error_rate: | 0.317239  | 0.272612               | 14.067         |
