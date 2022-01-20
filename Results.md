@@ -196,6 +196,22 @@ t_to_g_error_rate:
 ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_1/subst_freq.png)
 
 
+***
+
+## Error Profile using fgbio ErrorRateByReadPosition, trimmed 5 bp from the right.
+
+The substitution rates have been plotted at each read position. The rates are logged.
+
+![](https://github.com/TomasCumlin/scilife-project/blob/main/test_data/graphs/read_1_right_5.jpeg)
+
+![](https://github.com/TomasCumlin/scilife-project/blob/main/test_data/graphs/read_2_right_5.jpeg)
+
+![](https://github.com/TomasCumlin/scilife-project/blob/main/test_data/graphs/reads_right_5.jpeg)
+
+### Comparison between untrimmed and trimmed bam_file
+
+![](https://github.com/TomasCumlin/scilife-project/blob/main/test_data/graphs/reads_comparison.jpeg)
+
 **Obtained error rates from fgbio:**
 
 a_to_c_error_rate: 
