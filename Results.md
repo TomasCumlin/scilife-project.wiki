@@ -194,3 +194,42 @@ t_to_g_error_rate:
 **Substitution rate from mpileup and python**
 
 ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_1/subst_freq.png)
+
+
+**Obtained error rates from fgbio:**
+
+a_to_c_error_rate: 
+         0.323655 
+
+a_to_g_error_rate:
+         0.522538 
+
+a_to_t_error_rate:
+          0.12932 
+
+c_to_a_error_rate: 
+          0.26831 
+
+c_to_g_error_rate: 
+         0.190588 
+
+c_to_t_error_rate: 
+         0.357808 
+
+g_to_a_error_rate: 
+         0.356374 
+
+g_to_c_error_rate: 
+          0.23005 
+
+g_to_t_error_rate: 
+         0.152918 
+
+t_to_a_error_rate: 
+         0.219392 
+
+t_to_c_error_rate: 
+         0.470028 
+
+t_to_g_error_rate: 
+0.272612
