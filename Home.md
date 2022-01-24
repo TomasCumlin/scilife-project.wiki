@@ -44,3 +44,7 @@
 ### 2022-01-19
 * Obtained error rates using fgbio ErrorRateByReadPosition (script: fgbio.sh).
 * Plotted error rates with R-script subst_plots.R
+
+### 2022-01-21
+* Fgbio and mpileup give different results. Changed fbio setting min-base quality to 13 and got identical results to when fgbio uses default (0).
+* Tried mpileup where Q is set to 0. Included more reads in results but distribution was the same to when mpileup has Q at its default (13). 
