@@ -330,7 +330,7 @@ _Differences in expected and observed abundance of certain variants._
 | Trimmed, 20 right | Trimmed, 20 tail| 
 |-----------|-----------|
 | ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_1_right_20/subst_count_right_20.png) | ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_1_trimmed_tail_20/subst_count_tail20.png)  | 
-| https://github.com/TomasCumlin/scilife-project/blob/main/run_1_right_20/subst_freq_right_20.png  | ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_1_trimmed_tail_20/subst_freq_tail20.png)   | 
+| ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_1_right_20/subst_freq_right_20.png)  | ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_1_trimmed_tail_20/subst_freq_tail20.png)   | 
 
 
 ***
