@@ -228,3 +228,33 @@ The substitution rates have been plotted at each read position. The rates are lo
 | t_to_a_error_rate: | 0.228358  | 0.219392               | 3.926          |
 | t_to_c_error_rate: | 0.482691  | 0.470028               | 2.623          |
 | t_to_g_error_rate: | 0.317239  | 0.272612               | 14.067         |
+
+
+***
+
+## Run 1, right 20
+
+    folder: run_1_right_20
+    BAM-file: "right_20.bam"
+    BAMUtil: 20 bp from the right
+    Subst filtering: None
+    Mapq filtering: None
+
+### Variant Calling
+
+    Detected variants (%): 100.0 (#206)
+
+
+### Error Profile
+
+
+    subst_freq_right_20.png
+
+![](https://github.com/TomasCumlin/scilife-project/blob/main/run_1_right_20/subst_freq_right_20.png)
+
+
+    top_subst_right_20.png
+
+![](https://github.com/TomasCumlin/scilife-project/blob/main/run_1_right_20/top_subst_right_20.png)
+
+***
