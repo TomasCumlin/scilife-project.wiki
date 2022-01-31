@@ -214,7 +214,7 @@ The substitution rates have been plotted at each read position. The rates are lo
 
 **Obtained error rates from fgbio:**
 
-| Substutution type  | Untrimmed | Trimmed (5 from right) | Difference (%) |
+| Substutution type  | Difference, Untrimmed | Difference, Trimmed (5 from right) | Difference (%) |
 |--------------------|-----------|------------------------|----------------|
 | a_to_c_error_rate: | 1.683183  | 0.323655               | 80.771         |
 | a_to_g_error_rate: | 0.785186  | 0.522538               | 33.450         |
