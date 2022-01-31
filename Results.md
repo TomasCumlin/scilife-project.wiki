@@ -296,6 +296,9 @@ _Tails of read 1 and read 2 have been trimmed with fastp, 20 bp._
 
 Detected variants: 100 % (206)
 
+_Differences in expected and observed abundance of certain variants._
+
+
 | Location  | Untrimmed | right_20 | tail_20  | right_20, tail_20, difference |
 |-----------|-----------|----------|----------|-------------------------------|
 | 11181327  | 3.44828   | 3.44828  | 3.44828  | 0.000                         |
@@ -320,3 +323,14 @@ Detected variants: 100 % (206)
 | 29416326  | 10.03236  | 9.67742  | 9.67742  | 0.000                         |
 | 29416366  | 1.36452   | 1.32827  | 1.88679  | 0.559                         |
 | 29416615  | 6.75241   | 5.53746  | 6.45161  | 0.914                         |
+
+
+### Frequencies 
+
+| Untrimmed  | Trimmed, 20 right  | Trimmed, 20 tails  |
+|---|---|---|
+|   ![](https://github.com/TomasCumlin/scilife-project/blob/main/test_data/graphs/subst_count.png)|  ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_1_right_20/subst_count_right_20.png) |  https://github.com/TomasCumlin/scilife-project/blob/main/run_1_trimmed_tail_20/subst_count_tail20.png |
+| ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_1/subst_freq.png)  | https://github.com/TomasCumlin/scilife-project/blob/main/run_1_right_20/subst_freq_right_20.png  | https://github.com/TomasCumlin/scilife-project/blob/main/run_1_trimmed_tail_20/subst_freq_tail20.png  |
+
+
+***
