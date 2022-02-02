@@ -347,6 +347,7 @@ _Differences in expected and observed abundance of certain variants._
 |  **Trimmed front, 5bp** | **Trimmed tail, 5bp**  |
 
 
+
 ### Subst freq
 
 | Untrimmed  |  Trimmed both, 5bp |
@@ -354,3 +355,18 @@ _Differences in expected and observed abundance of certain variants._
 | ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_1_untrimmed/subst_freq_untrimmed.png)  | ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_1_trimmed_both_5/subst_freq_both_5.png)  |
 | ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_1_trimmed_front_5/subst_freq_front_5.png) | ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_1_trimming_tail_5/subst_freq_tail_5.png) |
 |  **Trimmed front, 5bp** | **Trimmed tail, 5bp**  |
+
+
+### Top substitution types
+
+**Untrimmed**
+![](https://github.com/TomasCumlin/scilife-project/blob/main/run_1_untrimmed/top_subst_untrimmed.png)
+
+**Trimmed both, 5bp**
+![](https://github.com/TomasCumlin/scilife-project/blob/main/run_1_trimmed_both_5/top_subst_both_5.png)
+
+**Trimmed front, 5bp**
+![](https://github.com/TomasCumlin/scilife-project/blob/main/run_1_trimmed_front_5/top_subst_front_5.png)
+
+**Trimmed tail, 5bp**
+![](https://github.com/TomasCumlin/scilife-project/blob/main/run_1_trimmed_tail_20/top_subst_tail20.png)
