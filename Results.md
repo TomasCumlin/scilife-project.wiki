@@ -369,4 +369,13 @@ _Differences in expected and observed abundance of certain variants._
 ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_1_trimmed_front_5/top_subst_front_5.png)
 
 **Trimmed tail, 5bp**
-![](https://github.com/TomasCumlin/scilife-project/blob/main/run_1_trimmed_tail_20/top_subst_tail20.png)
+![](https://github.com/TomasCumlin/scilife-project/blob/main/run_1_trimming_tail_5/top_subst_tail_5.png)
+
+
+### Transition/Tranversion ratio
+
+| Untrimmed  |  Trimmed both, 5bp |
+|---|---|
+| 0.7476962788920678  | 0.8718701958499261 |
+| 0.7622800851317078 | 0.8572438307686426 |
+|  **Trimmed front, 5bp** | **Trimmed tail, 5bp**  |
