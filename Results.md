@@ -344,4 +344,5 @@ _Differences in expected and observed abundance of certain variants._
 |---|---|
 | ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_1_untrimmed/subst_count_untrimmed.png)  | ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_1_trimmed_both_5/subst_count_both_5.png)  |
 | ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_1_trimmed_front_5/subst_count_front_5.png)  | ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_1_trimming_tail_5/subst_count_tail_5.png)  |
+|---|---|
 |  Trimmed front, 5bp | Trimmed tail, 5bp  |
