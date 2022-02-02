@@ -379,3 +379,11 @@ _Differences in expected and observed abundance of certain variants._
 | 0.7476962788920678  | 0.8718701958499261 |
 | 0.7622800851317078 | 0.8572438307686426 |
 |  **Trimmed front, 5bp** | **Trimmed tail, 5bp**  |
+
+### Quality Scores of read1
+
+| Untrimmed  |  Trimmed both, 5bp |
+|---|---|
+| ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_1_untrimmed/QS_untrimmed_read1.png)  | ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_1_trimmed_both_5/QS_both5_read1.png)|
+| ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_1_trimmed_front_5/QS_front5_read1.png)| ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_1_trimming_tail_5/QS_tail5_read1.png) |
+|  **Trimmed front, 5bp** | **Trimmed tail, 5bp**  |
