@@ -393,51 +393,51 @@ _Differences in expected and observed abundance of certain variants._
 
 ### Substitution frequency after filtering 
 
-| Untrimmed, >=8 substs filtered |   |
+| Untrimmed, >=8 substs filtered |  Untrimmed, >=5 substs filtered |
 |---|---|
-| ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_2_untrimmed_filter_8/subst_freq_filtered_8.png)  |   |
+| ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_2_untrimmed_filter_8/subst_freq_filtered_8.png)  | ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_2_untrimmed_filter_5/subst_freq_filtered_5.png)  |
 |   |   |
 |   |   |
 
 ### Substitution frequency of data filtered out  
 
-|  Untrimmed, >=8 substs filtered |   |
+|  Untrimmed, >=8 substs filtered |  Untrimmed, >=5 substs filtered |
 |---|---|
-| ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_2_untrimmed_filter_8/subst_freq_plain_filteredout_8.png)  |   |
+| ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_2_untrimmed_filter_8/subst_freq_plain_filteredout_8.png)  | ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_2_untrimmed_filter_5/subst_freq_plain_filteredout_5.png)  |
 |   |   |
 |   |   |
 
 
 ### Substitution counts after filtering  
 
-|  Untrimmed, >=8 substs filtered |   |
+|  Untrimmed, >=8 substs filtered | Untrimmed, >=5 substs filtered  |
 |---|---|
-|  ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_2_untrimmed_filter_8/subst_count_filtered_8.png) |   |
+|  ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_2_untrimmed_filter_8/subst_count_filtered_8.png) |  ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_2_untrimmed_filter_5/subst_count_filtered_5.png) |
 |   |   |
 |   |   |
 
 
 ### Substitution counts of data filtered out  
 
-|  Untrimmed, >=8 substs filtered |   |
+|  Untrimmed, >=8 substs filtered | Untrimmed, >=5 substs filtered  |
 |---|---|
-|  ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_2_untrimmed_filter_8/subst_count_plain_filteredout_8.png) |   |
+|  ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_2_untrimmed_filter_8/subst_count_plain_filteredout_8.png) | ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_2_untrimmed_filter_5/subst_count_plain_filteredout_5.png)  |
 |   |   |
 |   |   |
 
 ### Transition/Transversion ratio 
 
-|  Untrimmed, >=8 substs filtered |   |
+|  Untrimmed, >=8 substs filtered | Untrimmed, >=5 substs filtered  |
 |---|---|
-| 0.8352810260771367  |   |
+| 0.8352810260771367  | 0.942608295918704  |
 |   |   |
 |   |   |
 
 ### Variant calling check - detected variants
 
-|  Untrimmed, >=8 substs filtered |   |
+|  Untrimmed, >=8 substs filtered |  Untrimmed, >=5 substs filtered |
 |---|---|
-| 99.51 % |   |
+| 99.51 % |  99.51% |
 |   |   |
 |   |   |
 
@@ -445,7 +445,10 @@ _Differences in expected and observed abundance of certain variants._
 
 ### Top Substitutions 
 
-### Untrimmed, >=8 substs filtered 
+**Untrimmed, >=8 substs filtered **
 
 ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_2_untrimmed_filter_8/top_subst_filtered_8.png)
 
+**Untrimmed, >=5 substs filtered**
+
+![](https://github.com/TomasCumlin/scilife-project/blob/main/run_2_untrimmed_filter_5/top_subst_filtered_5.png)
