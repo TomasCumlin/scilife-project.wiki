@@ -396,16 +396,16 @@ _Differences in expected and observed abundance of certain variants._
 | Untrimmed, >=8 substs filtered |  Untrimmed, >=5 substs filtered |
 |---|---|
 | ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_2_untrimmed_filter_8/subst_freq_filtered_8.png)  | ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_2_untrimmed_filter_5/subst_freq_filtered_5.png)  |
-| **Trimmed 5bp tail, >=8 substs filtered**   |   |
-| ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_2_tail_5_filter_8/subst_freq_tail_5_filtered_8.png)  |   |
+| **Trimmed 5bp tail, >=8 substs filtered**   |  **Trimmed 5bp tail, >=5 substs filtered** |
+| ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_2_tail_5_filter_8/subst_freq_tail_5_filtered_8.png)  | ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_2_tail_5_filter_5/subst_freq_tail_5_filtered_5.png)  |
 
 ### Substitution frequency of data filtered out  
 
 |  Untrimmed, >=8 substs filtered |  Untrimmed, >=5 substs filtered |
 |---|---|
 | ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_2_untrimmed_filter_8/subst_freq_plain_filteredout_8.png)  | ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_2_untrimmed_filter_5/subst_freq_plain_filteredout_5.png)  |
-| **Trimmed 5bp tail, >=8 substs filtered**  |   |
-| ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_2_tail_5_filter_8/subst_freq_plain_tail_5_filteredout_8.png)  |   |
+| **Trimmed 5bp tail, >=8 substs filtered**  | **Trimmed 5bp tail, >=5 substs filtered**  |
+| ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_2_tail_5_filter_8/subst_freq_plain_tail_5_filteredout_8.png)  | ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_2_tail_5_filter_5/subst_freq_plain_tail_5_filteredout_5.png)  |
 
 
 ### Substitution counts after filtering  
@@ -413,8 +413,8 @@ _Differences in expected and observed abundance of certain variants._
 |  Untrimmed, >=8 substs filtered | Untrimmed, >=5 substs filtered  |
 |---|---|
 |  ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_2_untrimmed_filter_8/subst_count_filtered_8.png) |  ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_2_untrimmed_filter_5/subst_count_filtered_5.png) |
-| **Trimmed 5bp tail, >=8 substs filtered**  |   |
-|  ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_2_tail_5_filter_8/subst_count_tail_5_filtered_8.png) |   |
+| **Trimmed 5bp tail, >=8 substs filtered**  | **Trimmed 5bp tail, >=5 substs filtered**  |
+|  ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_2_tail_5_filter_8/subst_count_tail_5_filtered_8.png) | ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_2_tail_5_filter_5/subst_count_tail_5_filtered_5.png)  |
 
 
 ### Substitution counts of data filtered out  
@@ -422,24 +422,24 @@ _Differences in expected and observed abundance of certain variants._
 |  Untrimmed, >=8 substs filtered | Untrimmed, >=5 substs filtered  |
 |---|---|
 |  ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_2_untrimmed_filter_8/subst_count_plain_filteredout_8.png) | ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_2_untrimmed_filter_5/subst_count_plain_filteredout_5.png)  |
-| **Trimmed 5bp tail, >=8 substs filtered**  |   |
-| ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_2_tail_5_filter_8/subst_count_plain_tail_5_filteredout_8.png)  |   |
+| **Trimmed 5bp tail, >=8 substs filtered**  | **Trimmed 5bp tail, >=5 substs filtered**  |
+| ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_2_tail_5_filter_8/subst_count_plain_tail_5_filteredout_8.png)  | ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_2_tail_5_filter_5/subst_count_plain_tail_5_filteredout_5.png)  |
 
 ### Transition/Transversion ratio 
 
 |  Untrimmed, >=8 substs filtered | Untrimmed, >=5 substs filtered  |
 |---|---|
 | 0.8352810260771367  | 0.942608295918704  |
-| **Trimmed 5bp tail, >=8 substs filtered**  |   |
-| 0.952785433150744  |   |
+| **Trimmed 5bp tail, >=8 substs filtered**  | **Trimmed 5bp tail, >=5 substs filtered**  |
+| 0.952785433150744  | 1.0780414958156466  |
 
 ### Variant calling check - detected variants
 
 |  Untrimmed, >=8 substs filtered |  Untrimmed, >=5 substs filtered |
 |---|---|
 | 99.51% |  99.51% |
-| **Trimmed 5bp tail, >=8 substs filtered**  |   |
-|  100% |   |
+| **Trimmed 5bp tail, >=8 substs filtered**  | **Trimmed 5bp tail, >=5 substs filtered**  |
+|  100% | 99.51  |
 
 
 
@@ -456,3 +456,7 @@ _Differences in expected and observed abundance of certain variants._
 **Trimmed 5bp tail, >=8 substs filtered**
 
 ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_2_tail_5_filter_8/top_subst_tail_5_filtered_8.png)
+
+**Trimmed 5bp tail, >=5 substs filtered**
+
+![](https://github.com/TomasCumlin/scilife-project/blob/main/run_2_tail_5_filter_5/top_subst_tail_5_filtered_5.png)
