@@ -416,6 +416,15 @@ _Differences in expected and observed abundance of certain variants._
 | **Trimmed 5bp tail, >=8 substs filtered**  | **Trimmed 5bp tail, >=5 substs filtered**  |
 |  ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_2_tail_5_filter_8/subst_count_tail_5_filtered_8.png) | ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_2_tail_5_filter_5/subst_count_tail_5_filtered_5.png)  |
 
+### Substitution counts of filtered out data
+
+|  Untrimmed, >=8 substs filtered |  Untrimmed, >=5 substs filtered |
+|---|---|
+|![](https://github.com/TomasCumlin/scilife-project/blob/main/run_2_untrimmed_filter_8/subst_count_plain_filteredout_8.png) | ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_2_untrimmed_filter_5/subst_count_plain_filteredout_5.png) |
+| **Trimmed 5bp tail, >=8 substs filtered**  | **Trimmed 5bp tail, >=5 substs filtered**  |
+| ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_2_tail_5_filter_8/subst_count_plain_tail_5_filteredout_8.png) | ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_2_tail_5_filter_5/subst_count_plain_tail_5_filteredout_5.png) |
+
+
 
 ### Substitution counts of data filtered out  
 
@@ -441,6 +450,8 @@ _Differences in expected and observed abundance of certain variants._
 | **Trimmed 5bp tail, >=8 substs filtered**  | **Trimmed 5bp tail, >=5 substs filtered**  |
 |  100% | 99.51  |
 
+
+Filtered out: 55242464
 
 
 ### Top Substitutions 
