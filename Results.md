@@ -387,3 +387,65 @@ _Differences in expected and observed abundance of certain variants._
 | ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_1_untrimmed/QS_untrimmed_read1.png)  | ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_1_trimmed_both_5/QS_both5_read1.png)|
 | ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_1_trimmed_front_5/QS_front5_read1.png)| ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_1_trimming_tail_5/QS_tail5_read1.png) |
 |  **Trimmed front, 5bp** | **Trimmed tail, 5bp**  |
+
+
+## Run 1, untrimmed, trimmed 5bp tail, filtered substitutions 
+
+### Substitution frequency after filtering 
+
+| Untrimmed, >=8 substs filtered |   |
+|---|---|
+| ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_2_untrimmed_filter_8/subst_freq_filtered_8.png)  |   |
+|   |   |
+|   |   |
+
+### Substitution frequency of data filtered out  
+
+|  Untrimmed, >=8 substs filtered |   |
+|---|---|
+| ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_2_untrimmed_filter_8/subst_freq_plain_filteredout_8.png)  |   |
+|   |   |
+|   |   |
+
+
+### Substitution counts after filtering  
+
+|  Untrimmed, >=8 substs filtered |   |
+|---|---|
+|  ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_2_untrimmed_filter_8/subst_count_filtered_8.png) |   |
+|   |   |
+|   |   |
+
+
+### Substitution counts of data filtered out  
+
+|  Untrimmed, >=8 substs filtered |   |
+|---|---|
+|  ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_2_untrimmed_filter_8/subst_count_plain_filteredout_8.png) |   |
+|   |   |
+|   |   |
+
+### Transition/Transversion ratio 
+
+|  Untrimmed, >=8 substs filtered |   |
+|---|---|
+| 0.8352810260771367  |   |
+|   |   |
+|   |   |
+
+### Variant calling check - detected variants
+
+|  Untrimmed, >=8 substs filtered |   |
+|---|---|
+| 99.51 % |   |
+|   |   |
+|   |   |
+
+
+
+### Top Substitutions 
+
+### Untrimmed, >=8 substs filtered 
+
+![](https://github.com/TomasCumlin/scilife-project/blob/main/run_2_untrimmed_filter_8/top_subst_filtered_8.png)
+
