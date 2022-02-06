@@ -439,7 +439,7 @@ _Differences in expected and observed abundance of certain variants._
 |---|---|
 | 99.51% |  99.51% |
 | **Trimmed 5bp tail, >=8 substs filtered**  | **Trimmed 5bp tail, >=5 substs filtered**  |
-|  100% | 99.51  |
+|  99.51% | 99.51  |
 
 
 Filtered out: 55242464
