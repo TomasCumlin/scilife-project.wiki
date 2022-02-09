@@ -150,11 +150,11 @@ Code name: vc_gatk4.sh
    ** Output:** vcf-file
 
 
-Code name: vc_check.py
+Code name: vc_check_updated (previousely vc_check.py)
 
     **Input: **vcf-file (filtered or unfiltered) and HD832_variants.txt
 
-    **Output:** 3 txt-files with a list of detected variants, undetected variants and summary ratio. 
+    **Output:** 3 txt-files with a list of detected variants, undetected variants and summary ratio. Plot with correlation between observed and expected.
 
 
 *** 
