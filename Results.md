@@ -425,13 +425,18 @@ _Differences in expected and observed abundance of certain variants._
 | **Trimmed 5bp tail, >=8 substs filtered**  | **Trimmed 5bp tail, >=5 substs filtered**  |
 | ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_2_tail_5_filter_8/subst_count_plain_tail_5_filteredout_8.png)  | ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_2_tail_5_filter_5/subst_count_plain_tail_5_filteredout_5.png)  |
 
-### Transition/Transversion ratio 
+### Transition/Transversion Ratio 
 
-|  Untrimmed, >=8 substs filtered | Untrimmed, >=5 substs filtered  |
-|---|---|
-| 0.8352810260771367  | 0.942608295918704  |
-| **Trimmed 5bp tail, >=8 substs filtered**  | **Trimmed 5bp tail, >=5 substs filtered**  |
-| 0.952785433150744  | 1.0780414958156466  |
+| Data Batch        | Transition/Transversion Ratio |
+|-------------------|-------------------------------|
+| Untrimmed         | 0.7476962788920678            |
+| Filtered_8        | 0.8352810260771367            |
+| Filtered_5        | 0.942608295918704             |
+| Tail_5            | 0.8572438307686426            |
+| Tail_5_Filtered_8 | 0.952785433150744             |
+| Tail_5_Filtered_5 | 1.0780414958156466            |
+
+_Table x. The number of transition substitutions have been devided with the number of transversion substitutions for the different data batches._
 
 ### Variants Check - Expected Variants Detected in Data
 
