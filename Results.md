@@ -462,3 +462,26 @@ Filtered out: 55242464
 **Trimmed 5bp tail, >=5 substs filtered**
 
 ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_2_tail_5_filter_5/top_subst_tail_5_filtered_5.png)
+
+
+# Variants Abundance - Expected vs Observed 
+
+|  Untrimmed| Untrimmed, >=8 substs filtered  |
+|---|---|
+| ![](https://github.com/TomasCumlin/scilife-project/blob/main/variants_frequencies_plots/vc_check_correlation_unfiltered_updated.png) | ![](https://github.com/TomasCumlin/scilife-project/blob/main/variants_frequencies_plots/vc_check_correlation_Filtered_8.png)  |
+
+|  Untrimmed| Untrimmed, >=5 substs filtered  |
+|---|---|
+| ![](https://github.com/TomasCumlin/scilife-project/blob/main/variants_frequencies_plots/vc_check_correlation_unfiltered_updated.png) | ![](https://github.com/TomasCumlin/scilife-project/blob/main/variants_frequencies_plots/vc_check_correlation_Filtered_5.png) |
+
+|  Untrimmed| Trimmed from tail, 5bp |
+|---|---|
+| ![](https://github.com/TomasCumlin/scilife-project/blob/main/variants_frequencies_plots/vc_check_correlation_unfiltered_updated.png) | ![](https://github.com/TomasCumlin/scilife-project/blob/main/variants_frequencies_plots/vc_check_correlation_taiL_5.png) |
+
+|  Untrimmed| Trimmed from tail, 5bp, >=8 substs filtered  |
+|---|---|
+| ![](https://github.com/TomasCumlin/scilife-project/blob/main/variants_frequencies_plots/vc_check_correlation_unfiltered_updated.png) | ![](https://github.com/TomasCumlin/scilife-project/blob/main/variants_frequencies_plots/vc_check_correlation_taiL_5_filtered_8.png)|
+
+|  Untrimmed| Trimmed from tail, 5bp, >=5 substs filtered  |
+|---|---|
+| ![](https://github.com/TomasCumlin/scilife-project/blob/main/variants_frequencies_plots/vc_check_correlation_unfiltered_updated.png) | ![](https://github.com/TomasCumlin/scilife-project/blob/main/variants_frequencies_plots/vc_check_correlation_taiL_5_filtered_5.png)|
