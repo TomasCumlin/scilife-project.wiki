@@ -433,16 +433,20 @@ _Differences in expected and observed abundance of certain variants._
 | **Trimmed 5bp tail, >=8 substs filtered**  | **Trimmed 5bp tail, >=5 substs filtered**  |
 | 0.952785433150744  | 1.0780414958156466  |
 
-### Variant calling check - detected variants
+### Variants Check - Expected Variants Detected in Data
 
-|  Untrimmed, >=8 substs filtered |  Untrimmed, >=5 substs filtered |
-|---|---|
-| 99.51% |  99.51% |
-| **Trimmed 5bp tail, >=8 substs filtered**  | **Trimmed 5bp tail, >=5 substs filtered**  |
-|  99.51% | 99.51  |
+| Data (batch)      | Variants Detected (%) | Variants Not Detected (%) |
+|-------------------|-----------------------|---------------------------|
+| Untrimmed         |                   100 |                         0 |
+| Filtered_8        | 99.51                 |                     00.49 |
+| Filtered_5        | 99.51                 |                     00.49 |
+| Tail_5            | 100                   |                         0 |
+| Tail_5_Filtered_8 | 99.51                 |                     00.49 |
+| Tail_5_Filtered_5 | 99.51                 |                     00.49 |
+
+_Table x. A summary of percentage of expected variants that were detected and not detected in the different data batches. In those batches were detected variants did not reach 100 percent, it was one variant at location 55242464 that had been filtered out._
 
 
-Filtered out: 55242464
 
 
 ### Top Substitutions 
