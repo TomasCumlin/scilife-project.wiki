@@ -439,6 +439,10 @@ _Table x. A summary of percentage of expected variants that were detected and no
 
 ### Top Substitutions 
 
+**Untrimmed**
+
+![](https://github.com/TomasCumlin/scilife-project/blob/main/run_1_untrimmed/top_subst_untrimmmed.png)
+
 **Untrimmed, >=8 substs filtered**
 
 ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_2_untrimmed_filter_8/top_subst_filtered_8.png)
