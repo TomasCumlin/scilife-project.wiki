@@ -389,7 +389,7 @@ _Differences in expected and observed abundance of certain variants._
 |  **Trimmed front, 5bp** | **Trimmed tail, 5bp**  |
 
 
-## Run 1, untrimmed, trimmed 5bp tail, filtered substitutions 
+# Run 1, untrimmed, trimmed 5bp tail, filtered substitutions 
 
 ### Substitution frequency after filtering 
 
@@ -460,7 +460,7 @@ _Table x. A summary of percentage of expected variants that were detected and no
 ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_2_tail_5_filter_5/top_subst_tail_5_filtered_5.png)
 
 
-# Variants Abundance - Expected vs Observed 
+## Variants Abundance - Expected vs Observed 
 
 |  Untrimmed| Untrimmed, >=8 substitutions filtered  |
 |---|---|
@@ -491,3 +491,15 @@ _Fig x. The regression between the expected frequency of certain variants and th
 | ![](https://github.com/TomasCumlin/scilife-project/blob/main/variants_frequencies_plots/vc_check_correlation_unfiltered_updated.png) | ![](https://github.com/TomasCumlin/scilife-project/blob/main/variants_frequencies_plots/vc_check_correlation_taiL_5_filtered_5.png)|
 
 _Fig x. The regression between the expected frequency of certain variants and the observed variant frequencies in data where reads have been trimmed with 5 bp from the tail and reads with 5 or more substitutions have been filtered out._
+
+
+## Read Counts
+
+| Data Batch        | # Reads in BAM-file | Absolute difference from untrimmed  |
+|-------------------|---------------------|-------------------------------------|
+| Untrimmed         |           115661286 |                                   0 |
+| Filtered_8        |           113494515 |                             2166771 |
+| Filtered_5        |           111344365 |                             4316921 |
+| Tail_5            |           115201122 |                              460164 |
+| Tail_5_Filtered_8 |           113292155 |                             2369131 |
+| Tail_5_Filtered_5 |           111325543 |                             4335743 |
