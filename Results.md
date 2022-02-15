@@ -391,12 +391,12 @@ _Differences in expected and observed abundance of certain variants._
 
 # Run 1, untrimmed, trimmed 5bp tail, filtered substitutions 
 
-### Substitution frequency after filtering 
+### Substitution Frequencies 
 
 
 | Untrimmed and Unfiltered | Trimmed 5bp from tail    |
 |--------------------------|--------------------------|
-|                          |                          |
+|  ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_1_untrimmed/subst_freq_untrimmed.png)  |                          |
 | **Untrimmed_Filtered_8** | **Untrimmed_Filtered_8** |
 |                          |                          |
 | **Untrimmed_Filtered_5** | **Untrimmed_Filtered_5** |
@@ -407,11 +407,11 @@ _Differences in expected and observed abundance of certain variants._
 |                          |                          |
 
 
-### Substitution counts after filtering  
+### Substitution Counts 
 
 | Untrimmed and Unfiltered | Trimmed 5bp from tail    |
 |--------------------------|--------------------------|
-|                          |                          |
+| ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_1_untrimmed/subst_count_untrimmed.png) |                          |
 | **Untrimmed_Filtered_8** | **Untrimmed_Filtered_8** |
 |                          |                          |
 | **Untrimmed_Filtered_5** | **Untrimmed_Filtered_5** |
