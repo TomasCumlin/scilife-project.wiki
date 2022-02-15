@@ -393,19 +393,34 @@ _Differences in expected and observed abundance of certain variants._
 
 ### Substitution frequency after filtering 
 
-| Untrimmed, >=8 substs filtered |  Untrimmed, >=5 substs filtered |
-|---|---|
-| ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_2_untrimmed_filter_8/subst_freq_filtered_8.png)  | ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_2_untrimmed_filter_5/subst_freq_filtered_5.png)  |
-| **Trimmed 5bp tail, >=8 substs filtered**   |  **Trimmed 5bp tail, >=5 substs filtered** |
-| ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_2_tail_5_filter_8/subst_freq_tail_5_filtered_8.png)  | ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_2_tail_5_filter_5/subst_freq_tail_5_filtered_5.png)  |
+
+| Untrimmed and Unfiltered | Trimmed 5bp from tail    |
+|--------------------------|--------------------------|
+|                          |                          |
+| **Untrimmed_Filtered_8** | **Untrimmed_Filtered_8** |
+|                          |                          |
+| **Untrimmed_Filtered_5** | **Untrimmed_Filtered_5** |
+|                          |                          |
+| **Tail_5_Filtered_8**    | **Tail_5_Filtered_8**    |
+|                          |                          |
+| **Tail_5_Filtered_5**    | **Tail_5_Filtered_5**    |
+|                          |                          |
+
 
 ### Substitution counts after filtering  
 
-|  Untrimmed, >=8 substs filtered | Untrimmed, >=5 substs filtered  |
-|---|---|
-|  ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_2_untrimmed_filter_8/subst_count_filtered_8.png) |  ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_2_untrimmed_filter_5/subst_count_filtered_5.png) |
-| **Trimmed 5bp tail, >=8 substs filtered**  | **Trimmed 5bp tail, >=5 substs filtered**  |
-|  ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_2_tail_5_filter_8/subst_count_tail_5_filtered_8.png) | ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_2_tail_5_filter_5/subst_count_tail_5_filtered_5.png)  |
+| Untrimmed and Unfiltered | Trimmed 5bp from tail    |
+|--------------------------|--------------------------|
+|                          |                          |
+| **Untrimmed_Filtered_8** | **Untrimmed_Filtered_8** |
+|                          |                          |
+| **Untrimmed_Filtered_5** | **Untrimmed_Filtered_5** |
+|                          |                          |
+| **Tail_5_Filtered_8**    | **Tail_5_Filtered_8**    |
+|                          |                          |
+| **Tail_5_Filtered_5**    | **Tail_5_Filtered_5**    |
+|                          |                          |
+
 
 
 ### Transition/Transversion Ratio 
