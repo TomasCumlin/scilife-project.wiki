@@ -400,11 +400,11 @@ _Differences in expected and observed abundance of certain variants._
 | **Untrimmed_Filtered_8** | **Untrimmed_Filtered_8** |
 |                          |             ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_2_untrimmed_filter_8/subst_freq_filtered_8.png)             |
 | **Untrimmed_Filtered_5** | **Untrimmed_Filtered_5** |
-|                          |                          |
+|                          |            ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_2_untrimmed_filter_5/subst_freq_filtered_5.png)              |
 | **Tail_5_Filtered_8**    | **Tail_5_Filtered_8**    |
-|                          |                          |
+|                          |            ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_2_tail_5_filter_8/subst_freq_tail_5_filtered_8.png)              |
 | **Tail_5_Filtered_5**    | **Tail_5_Filtered_5**    |
-|                          |                          |
+|                          |              ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_2_tail_5_filter_5/subst_freq_tail_5_filtered_5.png)            |
 
 
 ### Substitution Counts 
@@ -415,11 +415,11 @@ _Differences in expected and observed abundance of certain variants._
 | **Untrimmed_Filtered_8** | **Untrimmed_Filtered_8** |
 |                          |             ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_2_untrimmed_filter_8/subst_count_filtered_8.png)             |
 | **Untrimmed_Filtered_5** | **Untrimmed_Filtered_5** |
-|                          |                          |
+|                          |             ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_2_untrimmed_filter_5/subst_count_filtered_5.png)             |
 | **Tail_5_Filtered_8**    | **Tail_5_Filtered_8**    |
-|                          |                          |
+|                          |            ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_2_tail_5_filter_8/subst_count_tail_5_filtered_8.png)              |
 | **Tail_5_Filtered_5**    | **Tail_5_Filtered_5**    |
-|                          |                          |
+|                          |            ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_2_tail_5_filter_5/subst_count_tail_5_filtered_5.png)              |
 
 
 
