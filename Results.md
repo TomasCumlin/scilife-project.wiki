@@ -396,9 +396,9 @@ _Differences in expected and observed abundance of certain variants._
 
 | Untrimmed and Unfiltered | Trimmed 5bp from tail    |
 |--------------------------|--------------------------|
-|  ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_1_untrimmed/subst_freq_untrimmed.png)  |                          |
+|  ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_1_untrimmed/subst_freq_untrimmed.png)  |  ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_1_trimming_tail_5/subst_freq_tail_5.png)  |
 | **Untrimmed_Filtered_8** | **Untrimmed_Filtered_8** |
-|                          |                          |
+|                          |             ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_2_untrimmed_filter_8/subst_freq_filtered_8.png)             |
 | **Untrimmed_Filtered_5** | **Untrimmed_Filtered_5** |
 |                          |                          |
 | **Tail_5_Filtered_8**    | **Tail_5_Filtered_8**    |
@@ -411,9 +411,9 @@ _Differences in expected and observed abundance of certain variants._
 
 | Untrimmed and Unfiltered | Trimmed 5bp from tail    |
 |--------------------------|--------------------------|
-| ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_1_untrimmed/subst_count_untrimmed.png) |                          |
+| ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_1_untrimmed/subst_count_untrimmed.png) |  ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_1_trimming_tail_5/subst_count_tail_5.png)    |
 | **Untrimmed_Filtered_8** | **Untrimmed_Filtered_8** |
-|                          |                          |
+|                          |             ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_2_untrimmed_filter_8/subst_count_filtered_8.png)             |
 | **Untrimmed_Filtered_5** | **Untrimmed_Filtered_5** |
 |                          |                          |
 | **Tail_5_Filtered_8**    | **Tail_5_Filtered_8**    |
