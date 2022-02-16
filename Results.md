@@ -405,6 +405,9 @@ _Differences in expected and observed abundance of certain variants._
 |             ![](https://github.com/TomasCumlin/scilife-project/blob/main/comparison_filtering/comparison_freq_Tail_5_Filtered_8.png)             |            ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_2_tail_5_filter_8/subst_freq_tail_5_filtered_8.png)              |
 | **Tail_5_Filtered_5**    | **Tail_5_Filtered_5**    |
 |             ![](https://github.com/TomasCumlin/scilife-project/blob/main/comparison_filtering/comparison_freq_Tail_5_Filtered_5.png)           |              ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_2_tail_5_filter_5/subst_freq_tail_5_filtered_5.png)            |
+| **MapQ_0**    | **Mapq_0**    |
+|          ![](https://github.com/TomasCumlin/scilife-project/blob/main/comparison_filtering/comparison_freq_mapq_0.png)           |      ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_1_mapq_0/subst_freq_mapq_0.png)             |
+
 
 
 ### Substitution Counts 
@@ -420,7 +423,8 @@ _Differences in expected and observed abundance of certain variants._
 |            ![](https://github.com/TomasCumlin/scilife-project/blob/main/comparison_filtering/comparison_count_Tail_5_Filtered_8.png)              |            ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_2_tail_5_filter_8/subst_count_tail_5_filtered_8.png)              |
 | **Tail_5_Filtered_5**    | **Tail_5_Filtered_5**    |
 |           ![](https://github.com/TomasCumlin/scilife-project/blob/main/comparison_filtering/comparison_count_Tail_5_Filtered_5.png)               |            ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_2_tail_5_filter_5/subst_count_tail_5_filtered_5.png)              |
-
+| **MapQ_0**    | **Mapq_0**    |
+|             ![](https://github.com/TomasCumlin/scilife-project/blob/main/comparison_filtering/comparison_count_mapq_0.png)             |      ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_1_mapq_0/subst_count_mapq_0.png)             |
 
 
 ### Transition/Transversion Ratio 
