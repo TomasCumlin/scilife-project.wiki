@@ -437,6 +437,7 @@ _Differences in expected and observed abundance of certain variants._
 | Tail_5            | 0.8572438307686426            |
 | Tail_5_Filtered_8 | 0.952785433150744             |
 | Tail_5_Filtered_5 | 1.0780414958156466            |
+| Mapq_0| 0.7466079252225309            |
 
 _Table x. The number of transition substitutions have been devided with the number of transversion substitutions for the different data batches._
 
@@ -478,6 +479,10 @@ _Table x. A summary of percentage of expected variants that were detected and no
 **Trimmed 5bp tail, >=5 substs filtered**
 
 ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_2_tail_5_filter_5/top_subst_tail_5_filtered_5.png)
+
+**Untrimmed, mapq=0 filtered**
+
+![](https://github.com/TomasCumlin/scilife-project/blob/main/run_1_mapq_0/top_subst_mapq_0.png)
 
 
 ## Variants Abundance - Expected vs Observed 
