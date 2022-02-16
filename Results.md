@@ -446,6 +446,7 @@ _Table x. The number of transition substitutions have been devided with the numb
 | Tail_5            | 100                   |                         0 |
 | Tail_5_Filtered_8 | 99.51                 |                     00.49 |
 | Tail_5_Filtered_5 | 99.51                 |                     00.49 |
+| MapQ_0 | 100                 |                     0 |
 
 _Table x. A summary of percentage of expected variants that were detected and not detected in the different data batches. In those batches were detected variants did not reach 100 percent, it was one variant at location 55242464 that had been filtered out._
 
