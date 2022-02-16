@@ -506,6 +506,11 @@ _Fig x. The regression between the expected frequency of certain variants and th
 | ![](https://github.com/TomasCumlin/scilife-project/blob/main/variants_frequencies_plots/vc_check_correlation_unfiltered_updated.png) | ![](https://github.com/TomasCumlin/scilife-project/blob/main/variants_frequencies_plots/vc_check_correlation_taiL_5_filtered_5.png)|
 
 _Fig x. The regression between the expected frequency of certain variants and the observed variant frequencies in data where reads have been trimmed with 5 bp from the tail and reads with 5 or more substitutions have been filtered out._
+|  Untrimmed| Umtrimmed, Reads of mapq 0 filtered |
+|---|---|
+| ![](https://github.com/TomasCumlin/scilife-project/blob/main/variants_frequencies_plots/vc_check_correlation_unfiltered_updated.png) | ![](https://github.com/TomasCumlin/scilife-project/blob/main/variants_frequencies_plots/vc_check_correlation_mapq_0.png)|
+
+_Fig x. The regression between the expected frequency of certain variants and the observed variant frequencies in data where reads have been trimmed with 5 bp from the tail and reads with 5 or more substitutions have been filtered out._
 
 
 ## Read Counts
