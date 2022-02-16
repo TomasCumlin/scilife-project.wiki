@@ -533,5 +533,6 @@ _Fig x. The regression between the expected frequency of certain variants and th
 | Tail_5            |           115201122 |                              460164 |
 | Tail_5_Filtered_8 |           113292155 |                             2369131 |
 | Tail_5_Filtered_5 |           111325543 |                             4335743 |
+| MapQ_0 |           112745502 |                             2915784 |
 
 _Table x. The number of reads abundant in the BAM-file of each data batch is presented in the second column. The third column displays how many reads differs in the BAM-files from the BAM-file of unfiltered and untrimmed data._
