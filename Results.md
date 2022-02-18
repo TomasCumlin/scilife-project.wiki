@@ -561,3 +561,20 @@ _Figure x. The coverage as counts for each position given in the BED-file. _
 
 ### Positions with highest coverage difference between untrimmed data and processed data. 
 
+**Untrimmed_Filtered_8**
+
+![](https://github.com/TomasCumlin/scilife-project/blob/main/coverage_data/highest_cov_diff_untrimmed_filtered_8.png)
+
+
+**Untrimmed_Filtered_5**
+
+![](https://github.com/TomasCumlin/scilife-project/blob/main/coverage_data/highest_cov_diff_untrimmed_filtered_5.png)
+
+
+**Tail_5_Filtered_8**
+![](https://github.com/TomasCumlin/scilife-project/blob/main/coverage_data/highest_cov_diff_tail_5_filtered_8.png)
+
+
+
+**Tail_5_Filtered_5**
+![](https://github.com/TomasCumlin/scilife-project/blob/main/coverage_data/highest_cov_diff_tail_5_filtered_5.png)
