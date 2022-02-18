@@ -536,3 +536,37 @@ _Fig x. The regression between the expected frequency of certain variants and th
 | MapQ_0 |           112745502 |                             2915784 |
 
 _Table x. The number of reads abundant in the BAM-file of each data batch is presented in the second column. The third column displays how many reads differs in the BAM-files from the BAM-file of unfiltered and untrimmed data._
+
+# Coverage, run 1
+
+### Coverage of the untrimmed data
+
+![](https://github.com/TomasCumlin/scilife-project/blob/main/coverage_data/coverage_Untrimmmed.png)
+_Figure x. The coverage as counts for each position given in the BED-file. _
+
+
+### Coverage Difference between untrimmed data and processed data. 
+
+| Untrimmed_Filtered_8     | Untrimmed_Filteredout_8     |
+|--------------------------|-----------------------------|
+|                          |                             |
+| **Untrimmed_Filtered_5** | **Untrimmed_Filteredout_5** |
+|                          |                             |
+| **Tail_5_Filtered_8**    | **Tail_5_Filteredout_8**    |
+|                          |                             |
+| **Tail_5_Filtered_5**    | **Tail_5_Filteredout_5**    |
+|                          |                             |
+
+
+
+### Positions with highest coverage difference between untrimmed data and processed data. 
+
+| Untrimmed_Filtered_8     | Untrimmed_Filteredout_8     |
+|--------------------------|-----------------------------|
+|                          |                             |
+| **Untrimmed_Filtered_5** | **Untrimmed_Filteredout_5** |
+|                          |                             |
+| **Tail_5_Filtered_8**    | **Tail_5_Filteredout_8**    |
+|                          |                             |
+| **Tail_5_Filtered_5**    | **Tail_5_Filteredout_5**    |
+|                          |                             |
