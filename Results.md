@@ -549,24 +549,15 @@ _Figure x. The coverage as counts for each position given in the BED-file. _
 
 | Untrimmed_Filtered_8     | Untrimmed_Filteredout_8     |
 |--------------------------|-----------------------------|
-|                          |                             |
+|          ![](https://github.com/TomasCumlin/scilife-project/blob/main/coverage_data/all_cov_dif_untrimmed_filtered_8.png)                |         ![](https://github.com/TomasCumlin/scilife-project/blob/main/coverage_data/all_cov_dif_untrimmed_filteredout_8.png)                    |
 | **Untrimmed_Filtered_5** | **Untrimmed_Filteredout_5** |
-|                          |                             |
+|           ![](https://github.com/TomasCumlin/scilife-project/blob/main/coverage_data/all_cov_dif_untrimmed_filtered_5.png)               |                ![](https://github.com/TomasCumlin/scilife-project/blob/main/coverage_data/all_cov_dif_untrimmed_filteredout_5.png)             |
 | **Tail_5_Filtered_8**    | **Tail_5_Filteredout_8**    |
-|                          |                             |
+|           ![](https://github.com/TomasCumlin/scilife-project/blob/main/coverage_data/all_cov_dif_tail_5_filtered_8.png)               |       ![](https://github.com/TomasCumlin/scilife-project/blob/main/coverage_data/all_cov_dif_tail_5_filteredout_8.png)                      |
 | **Tail_5_Filtered_5**    | **Tail_5_Filteredout_5**    |
-|                          |                             |
+|             ![](https://github.com/TomasCumlin/scilife-project/blob/main/coverage_data/all_cov_dif_tail_5_filtered_5.png)             |          ![](https://github.com/TomasCumlin/scilife-project/blob/main/coverage_data/all_cov_dif_tail_5_filteredout_5.png)                   |
 
 
 
 ### Positions with highest coverage difference between untrimmed data and processed data. 
 
-| Untrimmed_Filtered_8     | Untrimmed_Filteredout_8     |
-|--------------------------|-----------------------------|
-|                          |                             |
-| **Untrimmed_Filtered_5** | **Untrimmed_Filteredout_5** |
-|                          |                             |
-| **Tail_5_Filtered_8**    | **Tail_5_Filteredout_8**    |
-|                          |                             |
-| **Tail_5_Filtered_5**    | **Tail_5_Filteredout_5**    |
-|                          |                             |
