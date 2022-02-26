@@ -165,8 +165,8 @@ Code name: vc_check_updated (previousely vc_check.py)
 
 _Instead of obtaining a heavy pileup-file, it plots immediately. _
 
-**Code name:** pileup_plots.py 
-**Previous Code: **mpileup_substitution_count_updated.py (mpileup and subst graphs), subst_context_updated.py (need pileup file as input and gives subst plots) and subst_neighbour_freq_ratio.py (gives neighbour graphs and transition/transversion ratio). 
+**Code name:** pileup_plots_updated.py (same as pileup_plots.py also gives comparison plots). 
+**Previous Code: **pileup_plots.py, mpileup_substitution_count_updated.py (mpileup and subst graphs), subst_context_updated.py (need pileup file as input and gives subst plots) and subst_neighbour_freq_ratio.py (gives neighbour graphs and transition/transversion ratio). 
 
     Input: marked_duplicates.bam
 
