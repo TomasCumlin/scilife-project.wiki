@@ -587,12 +587,19 @@ _Figure x. The coverage as counts for each position given in the BED-file. _
 | Untrimmed and Unfiltered | Reads with Mapq > 40 removied   |
 |--------------------------|--------------------------|
 | ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_1_untrimmed/subst_count_untrimmed.png) |  ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_1_untrimmed_mapq_40/subst_count_mapq_40.png)   |
-|  | ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_1_untrimmed_mapq_40/subst_freq_mapq_40.png) |
+| ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_1/subst_freq.png) | ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_1_untrimmed_mapq_40/subst_freq_mapq_40.png) |
 
+
+### Removed data
+
+![](https://github.com/TomasCumlin/scilife-project/blob/main/run_1_untrimmed_mapq_40/comparison_count_mapq_40.png)
 
 ### Top substitutions 
 
 **Untrimmed and Unfiltered**
+
+![](https://github.com/TomasCumlin/scilife-project/blob/main/run_1_untrimmed/top_subst_untrimmmed.png)
+
 **Reads with Mapq > 40 removied **
 
 ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_1_untrimmed_mapq_40/top_subst_mapq_40.png)
@@ -602,7 +609,7 @@ _Figure x. The coverage as counts for each position given in the BED-file. _
 
 | Untrimmed and Unfiltered | Reads with Mapq > 40 removied   |
 |--------------------------|--------------------------|
-|  |  ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_1_untrimmed_mapq_40/vc_check_correlation_mapq_40.png)  |
+| ![](https://github.com/TomasCumlin/scilife-project/blob/main/variants_frequencies_plots/vc_check_correlation_unfiltered_updated.png) |  ![](https://github.com/TomasCumlin/scilife-project/blob/main/run_1_untrimmed_mapq_40/vc_check_correlation_mapq_40.png)  |
 
 _100% expected variants detected in filtered data. _
 
