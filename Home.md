@@ -48,3 +48,10 @@
 ### 2022-01-21
 * Fgbio and mpileup give different results. Changed fbio setting min-base quality to 13 and got identical results to when fgbio uses default (0).
 * Tried mpileup where Q is set to 0. Included more reads in results but distribution was the same to when mpileup has Q at its default (13). 
+
+
+### 2022-02-26
+* Filtered reads where mapq was 40 or lower.
+
+### 2022-02-27
+* Should correlation between expected and observed variants be meassured using R2 (Coefficient of determination) or r2 (Pearson's Coefficient along with its p-value)? Code vc_check_updated create both alternatives, but has not been run on all vcf batches yet.
